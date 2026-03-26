@@ -1,0 +1,2 @@
+# burnout-infographic
+バーンアウト
